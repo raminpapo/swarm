@@ -1,0 +1,2039 @@
+{
+  "repo_name": "swarm",
+  "repo_url": "http://local_proxy@127.0.0.1:29175/git/raminpapo/swarm",
+  "commit_sha": "0c82d7d868bb8e2d380dfd2a319b5c3a1f4c0cb9",
+  "generated_at": "2025-11-18T22:38:25.155330",
+  "generator_version": "1.0.0",
+  "statistics": {
+    "files_scanned": 289,
+    "docs_created": 717,
+    "words_estimated": 139307,
+    "bytes_written": 2876805
+  },
+  "file_map": {
+    ".pre-commit-config.yaml": {
+      "absolute": "/home/user/swarm/.pre-commit-config.yaml",
+      "relative": ".pre-commit-config.yaml",
+      "type": "text",
+      "size": 162,
+      "ext": ".yaml"
+    },
+    "setup.cfg": {
+      "absolute": "/home/user/swarm/setup.cfg",
+      "relative": "setup.cfg",
+      "type": "text",
+      "size": 549,
+      "ext": ".cfg"
+    },
+    "SECURITY.md": {
+      "absolute": "/home/user/swarm/SECURITY.md",
+      "relative": "SECURITY.md",
+      "type": "text",
+      "size": 415,
+      "ext": ".md"
+    },
+    "README.md": {
+      "absolute": "/home/user/swarm/README.md",
+      "relative": "README.md",
+      "type": "text",
+      "size": 16860,
+      "ext": ".md"
+    },
+    "generate_docs.py": {
+      "absolute": "/home/user/swarm/generate_docs.py",
+      "relative": "generate_docs.py",
+      "type": "text",
+      "size": 29708,
+      "ext": ".py"
+    },
+    "pyproject.toml": {
+      "absolute": "/home/user/swarm/pyproject.toml",
+      "relative": "pyproject.toml",
+      "type": "text",
+      "size": 80,
+      "ext": ".toml"
+    },
+    "LICENSE": {
+      "absolute": "/home/user/swarm/LICENSE",
+      "relative": "LICENSE",
+      "type": "text",
+      "size": 1063,
+      "ext": ""
+    },
+    ".gitignore": {
+      "absolute": "/home/user/swarm/.gitignore",
+      "relative": ".gitignore",
+      "type": "text",
+      "size": 1476,
+      "ext": ""
+    },
+    "examples/__init__.py": {
+      "absolute": "/home/user/swarm/examples/__init__.py",
+      "relative": "examples/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "examples/weather_agent/evals.py": {
+      "absolute": "/home/user/swarm/examples/weather_agent/evals.py",
+      "relative": "examples/weather_agent/evals.py",
+      "type": "text",
+      "size": 1041,
+      "ext": ".py"
+    },
+    "examples/weather_agent/README.md": {
+      "absolute": "/home/user/swarm/examples/weather_agent/README.md",
+      "relative": "examples/weather_agent/README.md",
+      "type": "text",
+      "size": 752,
+      "ext": ".md"
+    },
+    "examples/weather_agent/agents.py": {
+      "absolute": "/home/user/swarm/examples/weather_agent/agents.py",
+      "relative": "examples/weather_agent/agents.py",
+      "type": "text",
+      "size": 561,
+      "ext": ".py"
+    },
+    "examples/weather_agent/run.py": {
+      "absolute": "/home/user/swarm/examples/weather_agent/run.py",
+      "relative": "examples/weather_agent/run.py",
+      "type": "text",
+      "size": 144,
+      "ext": ".py"
+    },
+    "examples/triage_agent/evals_util.py": {
+      "absolute": "/home/user/swarm/examples/triage_agent/evals_util.py",
+      "relative": "examples/triage_agent/evals_util.py",
+      "type": "text",
+      "size": 588,
+      "ext": ".py"
+    },
+    "examples/triage_agent/evals.py": {
+      "absolute": "/home/user/swarm/examples/triage_agent/evals.py",
+      "relative": "examples/triage_agent/evals.py",
+      "type": "text",
+      "size": 2599,
+      "ext": ".py"
+    },
+    "examples/triage_agent/README.md": {
+      "absolute": "/home/user/swarm/examples/triage_agent/README.md",
+      "relative": "examples/triage_agent/README.md",
+      "type": "text",
+      "size": 742,
+      "ext": ".md"
+    },
+    "examples/triage_agent/agents.py": {
+      "absolute": "/home/user/swarm/examples/triage_agent/agents.py",
+      "relative": "examples/triage_agent/agents.py",
+      "type": "text",
+      "size": 1465,
+      "ext": ".py"
+    },
+    "examples/triage_agent/run.py": {
+      "absolute": "/home/user/swarm/examples/triage_agent/run.py",
+      "relative": "examples/triage_agent/run.py",
+      "type": "text",
+      "size": 129,
+      "ext": ".py"
+    },
+    "examples/basic/agent_handoff.py": {
+      "absolute": "/home/user/swarm/examples/basic/agent_handoff.py",
+      "relative": "examples/basic/agent_handoff.py",
+      "type": "text",
+      "size": 585,
+      "ext": ".py"
+    },
+    "examples/basic/simple_loop_no_helpers.py": {
+      "absolute": "/home/user/swarm/examples/basic/simple_loop_no_helpers.py",
+      "relative": "examples/basic/simple_loop_no_helpers.py",
+      "type": "text",
+      "size": 611,
+      "ext": ".py"
+    },
+    "examples/basic/bare_minimum.py": {
+      "absolute": "/home/user/swarm/examples/basic/bare_minimum.py",
+      "relative": "examples/basic/bare_minimum.py",
+      "type": "text",
+      "size": 274,
+      "ext": ".py"
+    },
+    "examples/basic/README.md": {
+      "absolute": "/home/user/swarm/examples/basic/README.md",
+      "relative": "examples/basic/README.md",
+      "type": "text",
+      "size": 1392,
+      "ext": ".md"
+    },
+    "examples/basic/function_calling.py": {
+      "absolute": "/home/user/swarm/examples/basic/function_calling.py",
+      "relative": "examples/basic/function_calling.py",
+      "type": "text",
+      "size": 400,
+      "ext": ".py"
+    },
+    "examples/basic/context_variables.py": {
+      "absolute": "/home/user/swarm/examples/basic/context_variables.py",
+      "relative": "examples/basic/context_variables.py",
+      "type": "text",
+      "size": 966,
+      "ext": ".py"
+    },
+    "examples/customer_service_lite/logs/session_20240425-175210.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_lite/logs/session_20240425-175210.json",
+      "relative": "examples/customer_service_lite/logs/session_20240425-175210.json",
+      "type": "text",
+      "size": 1936,
+      "ext": ".json"
+    },
+    "examples/customer_service_lite/logs/session_20240425-175154.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_lite/logs/session_20240425-175154.json",
+      "relative": "examples/customer_service_lite/logs/session_20240425-175154.json",
+      "type": "text",
+      "size": 1624,
+      "ext": ".json"
+    },
+    "examples/customer_service_lite/logs/session_20240425-175026.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_lite/logs/session_20240425-175026.json",
+      "relative": "examples/customer_service_lite/logs/session_20240425-175026.json",
+      "type": "text",
+      "size": 1374,
+      "ext": ".json"
+    },
+    "examples/customer_service_lite/logs/session_20240425-175112.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_lite/logs/session_20240425-175112.json",
+      "relative": "examples/customer_service_lite/logs/session_20240425-175112.json",
+      "type": "text",
+      "size": 1749,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/prep_data.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/prep_data.py",
+      "relative": "examples/customer_service_streaming/prep_data.py",
+      "type": "text",
+      "size": 1569,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/docker-compose.yaml": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/docker-compose.yaml",
+      "relative": "examples/customer_service_streaming/docker-compose.yaml",
+      "type": "text",
+      "size": 142,
+      "ext": ".yaml"
+    },
+    "examples/customer_service_streaming/main.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/main.py",
+      "relative": "examples/customer_service_streaming/main.py",
+      "type": "text",
+      "size": 2597,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/.gitignore": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/.gitignore",
+      "relative": "examples/customer_service_streaming/.gitignore",
+      "type": "text",
+      "size": 116,
+      "ext": ""
+    },
+    "examples/customer_service_streaming/configs/swarm_tasks.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/swarm_tasks.json",
+      "relative": "examples/customer_service_streaming/configs/swarm_tasks.json",
+      "type": "text",
+      "size": 390,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/configs/general.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/general.py",
+      "relative": "examples/customer_service_streaming/configs/general.py",
+      "type": "text",
+      "size": 438,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/configs/prompts.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/prompts.py",
+      "relative": "examples/customer_service_streaming/configs/prompts.py",
+      "type": "text",
+      "size": 8271,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/configs/__init__.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/__init__.py",
+      "relative": "examples/customer_service_streaming/configs/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/configs/tools/submit_ticket/tool.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/tools/submit_ticket/tool.json",
+      "relative": "examples/customer_service_streaming/configs/tools/submit_ticket/tool.json",
+      "type": "text",
+      "size": 460,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/configs/tools/submit_ticket/handler.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/tools/submit_ticket/handler.py",
+      "relative": "examples/customer_service_streaming/configs/tools/submit_ticket/handler.py",
+      "type": "text",
+      "size": 191,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/configs/tools/send_email/tool.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/tools/send_email/tool.json",
+      "relative": "examples/customer_service_streaming/configs/tools/send_email/tool.json",
+      "type": "text",
+      "size": 628,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/configs/tools/send_email/handler.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/tools/send_email/handler.py",
+      "relative": "examples/customer_service_streaming/configs/tools/send_email/handler.py",
+      "type": "text",
+      "size": 269,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/configs/tools/query_docs/tool.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/tools/query_docs/tool.json",
+      "relative": "examples/customer_service_streaming/configs/tools/query_docs/tool.json",
+      "type": "text",
+      "size": 475,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/configs/tools/query_docs/handler.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/tools/query_docs/handler.py",
+      "relative": "examples/customer_service_streaming/configs/tools/query_docs/handler.py",
+      "type": "text",
+      "size": 1646,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/configs/assistants/user_interface/assistant.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/configs/assistants/user_interface/assistant.json",
+      "relative": "examples/customer_service_streaming/configs/assistants/user_interface/assistant.json",
+      "type": "text",
+      "size": 400,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/src/utils.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/utils.py",
+      "relative": "examples/customer_service_streaming/src/utils.py",
+      "type": "text",
+      "size": 1484,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/validator.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/validator.py",
+      "relative": "examples/customer_service_streaming/src/validator.py",
+      "type": "text",
+      "size": 3205,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/__init__.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/__init__.py",
+      "relative": "examples/customer_service_streaming/src/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/arg_parser.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/arg_parser.py",
+      "relative": "examples/customer_service_streaming/src/arg_parser.py",
+      "type": "text",
+      "size": 907,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/swarm/tool.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/swarm/tool.py",
+      "relative": "examples/customer_service_streaming/src/swarm/tool.py",
+      "type": "text",
+      "size": 642,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/swarm/assistants.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/swarm/assistants.py",
+      "relative": "examples/customer_service_streaming/src/swarm/assistants.py",
+      "type": "text",
+      "size": 3353,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/swarm/conversation.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/swarm/conversation.py",
+      "relative": "examples/customer_service_streaming/src/swarm/conversation.py",
+      "type": "text",
+      "size": 849,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/swarm/swarm.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/swarm/swarm.py",
+      "relative": "examples/customer_service_streaming/src/swarm/swarm.py",
+      "type": "text",
+      "size": 1858,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/swarm/engines/local_engine.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/swarm/engines/local_engine.py",
+      "relative": "examples/customer_service_streaming/src/swarm/engines/local_engine.py",
+      "type": "text",
+      "size": 19899,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/swarm/engines/engine.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/swarm/engines/engine.py",
+      "relative": "examples/customer_service_streaming/src/swarm/engines/engine.py",
+      "type": "text",
+      "size": 91,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/swarm/engines/assistants_engine.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/swarm/engines/assistants_engine.py",
+      "relative": "examples/customer_service_streaming/src/swarm/engines/assistants_engine.py",
+      "type": "text",
+      "size": 15333,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/runs/run.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/runs/run.py",
+      "relative": "examples/customer_service_streaming/src/runs/run.py",
+      "type": "text",
+      "size": 1471,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/evals/eval_function.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/evals/eval_function.py",
+      "relative": "examples/customer_service_streaming/src/evals/eval_function.py",
+      "type": "text",
+      "size": 2254,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/src/tasks/task.py": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/src/tasks/task.py",
+      "relative": "examples/customer_service_streaming/src/tasks/task.py",
+      "type": "text",
+      "size": 750,
+      "ext": ".py"
+    },
+    "examples/customer_service_streaming/tests/test_prompts.jsonl": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/tests/test_prompts.jsonl",
+      "relative": "examples/customer_service_streaming/tests/test_prompts.jsonl",
+      "type": "text",
+      "size": 603,
+      "ext": ".jsonl"
+    },
+    "examples/customer_service_streaming/tests/test_runs/.gitkeep": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/tests/test_runs/.gitkeep",
+      "relative": "examples/customer_service_streaming/tests/test_runs/.gitkeep",
+      "type": "text",
+      "size": 0,
+      "ext": ""
+    },
+    "examples/customer_service_streaming/data/article_6399305.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6399305.json",
+      "relative": "examples/customer_service_streaming/data/article_6399305.json",
+      "type": "text",
+      "size": 1975,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6614161.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6614161.json",
+      "relative": "examples/customer_service_streaming/data/article_6614161.json",
+      "type": "text",
+      "size": 581,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6696591.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6696591.json",
+      "relative": "examples/customer_service_streaming/data/article_6696591.json",
+      "type": "text",
+      "size": 665,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6431339.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6431339.json",
+      "relative": "examples/customer_service_streaming/data/article_6431339.json",
+      "type": "text",
+      "size": 298,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891827.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891827.json",
+      "relative": "examples/customer_service_streaming/data/article_6891827.json",
+      "type": "text",
+      "size": 917,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6653653.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6653653.json",
+      "relative": "examples/customer_service_streaming/data/article_6653653.json",
+      "type": "text",
+      "size": 686,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6825453.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6825453.json",
+      "relative": "examples/customer_service_streaming/data/article_6825453.json",
+      "type": "text",
+      "size": 21537,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897204.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897204.json",
+      "relative": "examples/customer_service_streaming/data/article_6897204.json",
+      "type": "text",
+      "size": 1413,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897186.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897186.json",
+      "relative": "examples/customer_service_streaming/data/article_6897186.json",
+      "type": "text",
+      "size": 1394,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6614209.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6614209.json",
+      "relative": "examples/customer_service_streaming/data/article_6614209.json",
+      "type": "text",
+      "size": 1348,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6705023.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6705023.json",
+      "relative": "examples/customer_service_streaming/data/article_6705023.json",
+      "type": "text",
+      "size": 4154,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891839.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891839.json",
+      "relative": "examples/customer_service_streaming/data/article_6891839.json",
+      "type": "text",
+      "size": 2751,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897213.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897213.json",
+      "relative": "examples/customer_service_streaming/data/article_6897213.json",
+      "type": "text",
+      "size": 4033,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6783457.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6783457.json",
+      "relative": "examples/customer_service_streaming/data/article_6783457.json",
+      "type": "text",
+      "size": 4907,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6681258.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6681258.json",
+      "relative": "examples/customer_service_streaming/data/article_6681258.json",
+      "type": "text",
+      "size": 3579,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6272941.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6272941.json",
+      "relative": "examples/customer_service_streaming/data/article_6272941.json",
+      "type": "text",
+      "size": 8059,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891829.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891829.json",
+      "relative": "examples/customer_service_streaming/data/article_6891829.json",
+      "type": "text",
+      "size": 1850,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6613520.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6613520.json",
+      "relative": "examples/customer_service_streaming/data/article_6613520.json",
+      "type": "text",
+      "size": 6372,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6843909.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6843909.json",
+      "relative": "examples/customer_service_streaming/data/article_6843909.json",
+      "type": "text",
+      "size": 697,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6614457.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6614457.json",
+      "relative": "examples/customer_service_streaming/data/article_6614457.json",
+      "type": "text",
+      "size": 1454,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6641048.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6641048.json",
+      "relative": "examples/customer_service_streaming/data/article_6641048.json",
+      "type": "text",
+      "size": 987,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6643036.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6643036.json",
+      "relative": "examples/customer_service_streaming/data/article_6643036.json",
+      "type": "text",
+      "size": 619,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6338764.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6338764.json",
+      "relative": "examples/customer_service_streaming/data/article_6338764.json",
+      "type": "text",
+      "size": 2279,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6338765.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6338765.json",
+      "relative": "examples/customer_service_streaming/data/article_6338765.json",
+      "type": "text",
+      "size": 823,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891831.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891831.json",
+      "relative": "examples/customer_service_streaming/data/article_6891831.json",
+      "type": "text",
+      "size": 1416,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897194.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897194.json",
+      "relative": "examples/customer_service_streaming/data/article_6897194.json",
+      "type": "text",
+      "size": 1692,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897198.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897198.json",
+      "relative": "examples/customer_service_streaming/data/article_6897198.json",
+      "type": "text",
+      "size": 760,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6613605.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6613605.json",
+      "relative": "examples/customer_service_streaming/data/article_6613605.json",
+      "type": "text",
+      "size": 714,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891753.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891753.json",
+      "relative": "examples/customer_service_streaming/data/article_6891753.json",
+      "type": "text",
+      "size": 2254,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897199.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897199.json",
+      "relative": "examples/customer_service_streaming/data/article_6897199.json",
+      "type": "text",
+      "size": 804,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6233728.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6233728.json",
+      "relative": "examples/customer_service_streaming/data/article_6233728.json",
+      "type": "text",
+      "size": 7781,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6582391.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6582391.json",
+      "relative": "examples/customer_service_streaming/data/article_6582391.json",
+      "type": "text",
+      "size": 1109,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6901266.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6901266.json",
+      "relative": "examples/customer_service_streaming/data/article_6901266.json",
+      "type": "text",
+      "size": 450,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897191.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897191.json",
+      "relative": "examples/customer_service_streaming/data/article_6897191.json",
+      "type": "text",
+      "size": 1558,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6402865.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6402865.json",
+      "relative": "examples/customer_service_streaming/data/article_6402865.json",
+      "type": "text",
+      "size": 306,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6425277.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6425277.json",
+      "relative": "examples/customer_service_streaming/data/article_6425277.json",
+      "type": "text",
+      "size": 509,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6781222.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6781222.json",
+      "relative": "examples/customer_service_streaming/data/article_6781222.json",
+      "type": "text",
+      "size": 805,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6643167.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6643167.json",
+      "relative": "examples/customer_service_streaming/data/article_6643167.json",
+      "type": "text",
+      "size": 1296,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6584249.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6584249.json",
+      "relative": "examples/customer_service_streaming/data/article_6584249.json",
+      "type": "text",
+      "size": 508,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897202.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897202.json",
+      "relative": "examples/customer_service_streaming/data/article_6897202.json",
+      "type": "text",
+      "size": 1079,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6640864.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6640864.json",
+      "relative": "examples/customer_service_streaming/data/article_6640864.json",
+      "type": "text",
+      "size": 990,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6897179.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6897179.json",
+      "relative": "examples/customer_service_streaming/data/article_6897179.json",
+      "type": "text",
+      "size": 1384,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891767.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891767.json",
+      "relative": "examples/customer_service_streaming/data/article_6891767.json",
+      "type": "text",
+      "size": 1101,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6582257.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6582257.json",
+      "relative": "examples/customer_service_streaming/data/article_6582257.json",
+      "type": "text",
+      "size": 891,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6684216.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6684216.json",
+      "relative": "examples/customer_service_streaming/data/article_6684216.json",
+      "type": "text",
+      "size": 2277,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891834.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891834.json",
+      "relative": "examples/customer_service_streaming/data/article_6891834.json",
+      "type": "text",
+      "size": 1337,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6891781.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6891781.json",
+      "relative": "examples/customer_service_streaming/data/article_6891781.json",
+      "type": "text",
+      "size": 1277,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6742369.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6742369.json",
+      "relative": "examples/customer_service_streaming/data/article_6742369.json",
+      "type": "text",
+      "size": 997,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6654303.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6654303.json",
+      "relative": "examples/customer_service_streaming/data/article_6654303.json",
+      "type": "text",
+      "size": 2408,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6811186.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6811186.json",
+      "relative": "examples/customer_service_streaming/data/article_6811186.json",
+      "type": "text",
+      "size": 4676,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6468065.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6468065.json",
+      "relative": "examples/customer_service_streaming/data/article_6468065.json",
+      "type": "text",
+      "size": 2410,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6584194.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6584194.json",
+      "relative": "examples/customer_service_streaming/data/article_6584194.json",
+      "type": "text",
+      "size": 673,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6485334.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6485334.json",
+      "relative": "examples/customer_service_streaming/data/article_6485334.json",
+      "type": "text",
+      "size": 3269,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6431922.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6431922.json",
+      "relative": "examples/customer_service_streaming/data/article_6431922.json",
+      "type": "text",
+      "size": 438,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6613657.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6613657.json",
+      "relative": "examples/customer_service_streaming/data/article_6613657.json",
+      "type": "text",
+      "size": 856,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6643200.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6643200.json",
+      "relative": "examples/customer_service_streaming/data/article_6643200.json",
+      "type": "text",
+      "size": 1427,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6843914.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6843914.json",
+      "relative": "examples/customer_service_streaming/data/article_6843914.json",
+      "type": "text",
+      "size": 287,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6643004.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6643004.json",
+      "relative": "examples/customer_service_streaming/data/article_6643004.json",
+      "type": "text",
+      "size": 1286,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6639781.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6639781.json",
+      "relative": "examples/customer_service_streaming/data/article_6639781.json",
+      "type": "text",
+      "size": 896,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6272952.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6272952.json",
+      "relative": "examples/customer_service_streaming/data/article_6272952.json",
+      "type": "text",
+      "size": 4744,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6654000.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6654000.json",
+      "relative": "examples/customer_service_streaming/data/article_6654000.json",
+      "type": "text",
+      "size": 9214,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6643435.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6643435.json",
+      "relative": "examples/customer_service_streaming/data/article_6643435.json",
+      "type": "text",
+      "size": 983,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6640792.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6640792.json",
+      "relative": "examples/customer_service_streaming/data/article_6640792.json",
+      "type": "text",
+      "size": 562,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6882433.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6882433.json",
+      "relative": "examples/customer_service_streaming/data/article_6882433.json",
+      "type": "text",
+      "size": 2351,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6950777.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6950777.json",
+      "relative": "examples/customer_service_streaming/data/article_6950777.json",
+      "type": "text",
+      "size": 4082,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6283125.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6283125.json",
+      "relative": "examples/customer_service_streaming/data/article_6283125.json",
+      "type": "text",
+      "size": 2967,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6516417.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6516417.json",
+      "relative": "examples/customer_service_streaming/data/article_6516417.json",
+      "type": "text",
+      "size": 4380,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6613629.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6613629.json",
+      "relative": "examples/customer_service_streaming/data/article_6613629.json",
+      "type": "text",
+      "size": 2363,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6378378.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6378378.json",
+      "relative": "examples/customer_service_streaming/data/article_6378378.json",
+      "type": "text",
+      "size": 683,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6837156.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6837156.json",
+      "relative": "examples/customer_service_streaming/data/article_6837156.json",
+      "type": "text",
+      "size": 272,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6640875.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6640875.json",
+      "relative": "examples/customer_service_streaming/data/article_6640875.json",
+      "type": "text",
+      "size": 1164,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6378407.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6378407.json",
+      "relative": "examples/customer_service_streaming/data/article_6378407.json",
+      "type": "text",
+      "size": 8296,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6781152.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6781152.json",
+      "relative": "examples/customer_service_streaming/data/article_6781152.json",
+      "type": "text",
+      "size": 866,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6824809.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6824809.json",
+      "relative": "examples/customer_service_streaming/data/article_6824809.json",
+      "type": "text",
+      "size": 2439,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6781228.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6781228.json",
+      "relative": "examples/customer_service_streaming/data/article_6781228.json",
+      "type": "text",
+      "size": 790,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/data/article_6503842.json": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/data/article_6503842.json",
+      "relative": "examples/customer_service_streaming/data/article_6503842.json",
+      "type": "text",
+      "size": 835,
+      "ext": ".json"
+    },
+    "examples/customer_service_streaming/logs/.gitkeep": {
+      "absolute": "/home/user/swarm/examples/customer_service_streaming/logs/.gitkeep",
+      "relative": "examples/customer_service_streaming/logs/.gitkeep",
+      "type": "text",
+      "size": 0,
+      "ext": ""
+    },
+    "examples/support_bot/prep_data.py": {
+      "absolute": "/home/user/swarm/examples/support_bot/prep_data.py",
+      "relative": "examples/support_bot/prep_data.py",
+      "type": "text",
+      "size": 1779,
+      "ext": ".py"
+    },
+    "examples/support_bot/customer_service.py": {
+      "absolute": "/home/user/swarm/examples/support_bot/customer_service.py",
+      "relative": "examples/support_bot/customer_service.py",
+      "type": "text",
+      "size": 2714,
+      "ext": ".py"
+    },
+    "examples/support_bot/docker-compose.yaml": {
+      "absolute": "/home/user/swarm/examples/support_bot/docker-compose.yaml",
+      "relative": "examples/support_bot/docker-compose.yaml",
+      "type": "text",
+      "size": 122,
+      "ext": ".yaml"
+    },
+    "examples/support_bot/requirements.txt": {
+      "absolute": "/home/user/swarm/examples/support_bot/requirements.txt",
+      "relative": "examples/support_bot/requirements.txt",
+      "type": "text",
+      "size": 13,
+      "ext": ".txt"
+    },
+    "examples/support_bot/README.md": {
+      "absolute": "/home/user/swarm/examples/support_bot/README.md",
+      "relative": "examples/support_bot/README.md",
+      "type": "text",
+      "size": 908,
+      "ext": ".md"
+    },
+    "examples/support_bot/main.py": {
+      "absolute": "/home/user/swarm/examples/support_bot/main.py",
+      "relative": "examples/support_bot/main.py",
+      "type": "text",
+      "size": 2745,
+      "ext": ".py"
+    },
+    "examples/support_bot/__init__.py": {
+      "absolute": "/home/user/swarm/examples/support_bot/__init__.py",
+      "relative": "examples/support_bot/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "examples/support_bot/Makefile": {
+      "absolute": "/home/user/swarm/examples/support_bot/Makefile",
+      "relative": "examples/support_bot/Makefile",
+      "type": "text",
+      "size": 112,
+      "ext": ""
+    },
+    "examples/support_bot/data/article_6399305.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6399305.json",
+      "relative": "examples/support_bot/data/article_6399305.json",
+      "type": "text",
+      "size": 1975,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6614161.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6614161.json",
+      "relative": "examples/support_bot/data/article_6614161.json",
+      "type": "text",
+      "size": 581,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6696591.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6696591.json",
+      "relative": "examples/support_bot/data/article_6696591.json",
+      "type": "text",
+      "size": 665,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6431339.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6431339.json",
+      "relative": "examples/support_bot/data/article_6431339.json",
+      "type": "text",
+      "size": 298,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891827.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891827.json",
+      "relative": "examples/support_bot/data/article_6891827.json",
+      "type": "text",
+      "size": 917,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6653653.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6653653.json",
+      "relative": "examples/support_bot/data/article_6653653.json",
+      "type": "text",
+      "size": 686,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6825453.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6825453.json",
+      "relative": "examples/support_bot/data/article_6825453.json",
+      "type": "text",
+      "size": 21540,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897204.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897204.json",
+      "relative": "examples/support_bot/data/article_6897204.json",
+      "type": "text",
+      "size": 1413,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897186.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897186.json",
+      "relative": "examples/support_bot/data/article_6897186.json",
+      "type": "text",
+      "size": 1394,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6614209.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6614209.json",
+      "relative": "examples/support_bot/data/article_6614209.json",
+      "type": "text",
+      "size": 1348,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6705023.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6705023.json",
+      "relative": "examples/support_bot/data/article_6705023.json",
+      "type": "text",
+      "size": 4154,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891839.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891839.json",
+      "relative": "examples/support_bot/data/article_6891839.json",
+      "type": "text",
+      "size": 2751,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897213.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897213.json",
+      "relative": "examples/support_bot/data/article_6897213.json",
+      "type": "text",
+      "size": 4033,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6783457.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6783457.json",
+      "relative": "examples/support_bot/data/article_6783457.json",
+      "type": "text",
+      "size": 4907,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6681258.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6681258.json",
+      "relative": "examples/support_bot/data/article_6681258.json",
+      "type": "text",
+      "size": 3579,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6272941.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6272941.json",
+      "relative": "examples/support_bot/data/article_6272941.json",
+      "type": "text",
+      "size": 8059,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891829.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891829.json",
+      "relative": "examples/support_bot/data/article_6891829.json",
+      "type": "text",
+      "size": 1850,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6613520.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6613520.json",
+      "relative": "examples/support_bot/data/article_6613520.json",
+      "type": "text",
+      "size": 6372,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6843909.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6843909.json",
+      "relative": "examples/support_bot/data/article_6843909.json",
+      "type": "text",
+      "size": 697,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6614457.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6614457.json",
+      "relative": "examples/support_bot/data/article_6614457.json",
+      "type": "text",
+      "size": 1454,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6641048.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6641048.json",
+      "relative": "examples/support_bot/data/article_6641048.json",
+      "type": "text",
+      "size": 987,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6643036.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6643036.json",
+      "relative": "examples/support_bot/data/article_6643036.json",
+      "type": "text",
+      "size": 619,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6338764.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6338764.json",
+      "relative": "examples/support_bot/data/article_6338764.json",
+      "type": "text",
+      "size": 2279,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6338765.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6338765.json",
+      "relative": "examples/support_bot/data/article_6338765.json",
+      "type": "text",
+      "size": 823,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891831.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891831.json",
+      "relative": "examples/support_bot/data/article_6891831.json",
+      "type": "text",
+      "size": 1416,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897194.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897194.json",
+      "relative": "examples/support_bot/data/article_6897194.json",
+      "type": "text",
+      "size": 1692,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897198.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897198.json",
+      "relative": "examples/support_bot/data/article_6897198.json",
+      "type": "text",
+      "size": 760,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6613605.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6613605.json",
+      "relative": "examples/support_bot/data/article_6613605.json",
+      "type": "text",
+      "size": 714,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891753.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891753.json",
+      "relative": "examples/support_bot/data/article_6891753.json",
+      "type": "text",
+      "size": 2254,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897199.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897199.json",
+      "relative": "examples/support_bot/data/article_6897199.json",
+      "type": "text",
+      "size": 804,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6233728.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6233728.json",
+      "relative": "examples/support_bot/data/article_6233728.json",
+      "type": "text",
+      "size": 7781,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6582391.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6582391.json",
+      "relative": "examples/support_bot/data/article_6582391.json",
+      "type": "text",
+      "size": 1109,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6901266.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6901266.json",
+      "relative": "examples/support_bot/data/article_6901266.json",
+      "type": "text",
+      "size": 450,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897191.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897191.json",
+      "relative": "examples/support_bot/data/article_6897191.json",
+      "type": "text",
+      "size": 1558,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6402865.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6402865.json",
+      "relative": "examples/support_bot/data/article_6402865.json",
+      "type": "text",
+      "size": 306,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6425277.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6425277.json",
+      "relative": "examples/support_bot/data/article_6425277.json",
+      "type": "text",
+      "size": 509,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6781222.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6781222.json",
+      "relative": "examples/support_bot/data/article_6781222.json",
+      "type": "text",
+      "size": 805,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6643167.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6643167.json",
+      "relative": "examples/support_bot/data/article_6643167.json",
+      "type": "text",
+      "size": 1296,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6584249.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6584249.json",
+      "relative": "examples/support_bot/data/article_6584249.json",
+      "type": "text",
+      "size": 508,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897202.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897202.json",
+      "relative": "examples/support_bot/data/article_6897202.json",
+      "type": "text",
+      "size": 1079,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6640864.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6640864.json",
+      "relative": "examples/support_bot/data/article_6640864.json",
+      "type": "text",
+      "size": 990,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6897179.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6897179.json",
+      "relative": "examples/support_bot/data/article_6897179.json",
+      "type": "text",
+      "size": 1384,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891767.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891767.json",
+      "relative": "examples/support_bot/data/article_6891767.json",
+      "type": "text",
+      "size": 1101,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6582257.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6582257.json",
+      "relative": "examples/support_bot/data/article_6582257.json",
+      "type": "text",
+      "size": 891,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6684216.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6684216.json",
+      "relative": "examples/support_bot/data/article_6684216.json",
+      "type": "text",
+      "size": 2277,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891834.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891834.json",
+      "relative": "examples/support_bot/data/article_6891834.json",
+      "type": "text",
+      "size": 1337,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6891781.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6891781.json",
+      "relative": "examples/support_bot/data/article_6891781.json",
+      "type": "text",
+      "size": 1277,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6742369.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6742369.json",
+      "relative": "examples/support_bot/data/article_6742369.json",
+      "type": "text",
+      "size": 997,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6654303.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6654303.json",
+      "relative": "examples/support_bot/data/article_6654303.json",
+      "type": "text",
+      "size": 2408,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6811186.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6811186.json",
+      "relative": "examples/support_bot/data/article_6811186.json",
+      "type": "text",
+      "size": 4663,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6468065.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6468065.json",
+      "relative": "examples/support_bot/data/article_6468065.json",
+      "type": "text",
+      "size": 2410,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6584194.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6584194.json",
+      "relative": "examples/support_bot/data/article_6584194.json",
+      "type": "text",
+      "size": 673,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6485334.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6485334.json",
+      "relative": "examples/support_bot/data/article_6485334.json",
+      "type": "text",
+      "size": 3269,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6431922.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6431922.json",
+      "relative": "examples/support_bot/data/article_6431922.json",
+      "type": "text",
+      "size": 438,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6613657.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6613657.json",
+      "relative": "examples/support_bot/data/article_6613657.json",
+      "type": "text",
+      "size": 856,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6643200.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6643200.json",
+      "relative": "examples/support_bot/data/article_6643200.json",
+      "type": "text",
+      "size": 1427,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6843914.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6843914.json",
+      "relative": "examples/support_bot/data/article_6843914.json",
+      "type": "text",
+      "size": 287,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6643004.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6643004.json",
+      "relative": "examples/support_bot/data/article_6643004.json",
+      "type": "text",
+      "size": 1286,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6639781.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6639781.json",
+      "relative": "examples/support_bot/data/article_6639781.json",
+      "type": "text",
+      "size": 896,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6272952.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6272952.json",
+      "relative": "examples/support_bot/data/article_6272952.json",
+      "type": "text",
+      "size": 4744,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6654000.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6654000.json",
+      "relative": "examples/support_bot/data/article_6654000.json",
+      "type": "text",
+      "size": 9214,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6643435.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6643435.json",
+      "relative": "examples/support_bot/data/article_6643435.json",
+      "type": "text",
+      "size": 983,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6640792.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6640792.json",
+      "relative": "examples/support_bot/data/article_6640792.json",
+      "type": "text",
+      "size": 562,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6882433.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6882433.json",
+      "relative": "examples/support_bot/data/article_6882433.json",
+      "type": "text",
+      "size": 2351,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6950777.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6950777.json",
+      "relative": "examples/support_bot/data/article_6950777.json",
+      "type": "text",
+      "size": 4082,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6283125.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6283125.json",
+      "relative": "examples/support_bot/data/article_6283125.json",
+      "type": "text",
+      "size": 2967,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6516417.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6516417.json",
+      "relative": "examples/support_bot/data/article_6516417.json",
+      "type": "text",
+      "size": 4380,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6613629.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6613629.json",
+      "relative": "examples/support_bot/data/article_6613629.json",
+      "type": "text",
+      "size": 2363,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6378378.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6378378.json",
+      "relative": "examples/support_bot/data/article_6378378.json",
+      "type": "text",
+      "size": 683,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6837156.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6837156.json",
+      "relative": "examples/support_bot/data/article_6837156.json",
+      "type": "text",
+      "size": 272,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6640875.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6640875.json",
+      "relative": "examples/support_bot/data/article_6640875.json",
+      "type": "text",
+      "size": 1164,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6378407.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6378407.json",
+      "relative": "examples/support_bot/data/article_6378407.json",
+      "type": "text",
+      "size": 8296,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6781152.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6781152.json",
+      "relative": "examples/support_bot/data/article_6781152.json",
+      "type": "text",
+      "size": 866,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6824809.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6824809.json",
+      "relative": "examples/support_bot/data/article_6824809.json",
+      "type": "text",
+      "size": 2439,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6781228.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6781228.json",
+      "relative": "examples/support_bot/data/article_6781228.json",
+      "type": "text",
+      "size": 790,
+      "ext": ".json"
+    },
+    "examples/support_bot/data/article_6503842.json": {
+      "absolute": "/home/user/swarm/examples/support_bot/data/article_6503842.json",
+      "relative": "examples/support_bot/data/article_6503842.json",
+      "type": "text",
+      "size": 835,
+      "ext": ".json"
+    },
+    "examples/personal_shopper/database.py": {
+      "absolute": "/home/user/swarm/examples/personal_shopper/database.py",
+      "relative": "examples/personal_shopper/database.py",
+      "type": "text",
+      "size": 4463,
+      "ext": ".py"
+    },
+    "examples/personal_shopper/README.md": {
+      "absolute": "/home/user/swarm/examples/personal_shopper/README.md",
+      "relative": "examples/personal_shopper/README.md",
+      "type": "text",
+      "size": 870,
+      "ext": ".md"
+    },
+    "examples/personal_shopper/main.py": {
+      "absolute": "/home/user/swarm/examples/personal_shopper/main.py",
+      "relative": "examples/personal_shopper/main.py",
+      "type": "text",
+      "size": 4927,
+      "ext": ".py"
+    },
+    "examples/personal_shopper/__init__.py": {
+      "absolute": "/home/user/swarm/examples/personal_shopper/__init__.py",
+      "relative": "examples/personal_shopper/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "examples/customer_service/logs/session_20240422-135231.json": {
+      "absolute": "/home/user/swarm/examples/customer_service/logs/session_20240422-135231.json",
+      "relative": "examples/customer_service/logs/session_20240422-135231.json",
+      "type": "text",
+      "size": 1959,
+      "ext": ".json"
+    },
+    "examples/customer_service/logs/session_20240422-135321.json": {
+      "absolute": "/home/user/swarm/examples/customer_service/logs/session_20240422-135321.json",
+      "relative": "examples/customer_service/logs/session_20240422-135321.json",
+      "type": "text",
+      "size": 2128,
+      "ext": ".json"
+    },
+    "examples/customer_service/logs/session_20240422-141344.json": {
+      "absolute": "/home/user/swarm/examples/customer_service/logs/session_20240422-141344.json",
+      "relative": "examples/customer_service/logs/session_20240422-141344.json",
+      "type": "text",
+      "size": 558,
+      "ext": ".json"
+    },
+    "examples/customer_service/logs/session_20240422-134602.json": {
+      "absolute": "/home/user/swarm/examples/customer_service/logs/session_20240422-134602.json",
+      "relative": "examples/customer_service/logs/session_20240422-134602.json",
+      "type": "text",
+      "size": 1554,
+      "ext": ".json"
+    },
+    "examples/customer_service/logs/session_20240422-140035.json": {
+      "absolute": "/home/user/swarm/examples/customer_service/logs/session_20240422-140035.json",
+      "relative": "examples/customer_service/logs/session_20240422-140035.json",
+      "type": "text",
+      "size": 558,
+      "ext": ".json"
+    },
+    "examples/airline/README.md": {
+      "absolute": "/home/user/swarm/examples/airline/README.md",
+      "relative": "examples/airline/README.md",
+      "type": "text",
+      "size": 1889,
+      "ext": ".md"
+    },
+    "examples/airline/main.py": {
+      "absolute": "/home/user/swarm/examples/airline/main.py",
+      "relative": "examples/airline/main.py",
+      "type": "text",
+      "size": 699,
+      "ext": ".py"
+    },
+    "examples/airline/__init__.py": {
+      "absolute": "/home/user/swarm/examples/airline/__init__.py",
+      "relative": "examples/airline/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "examples/airline/configs/tools.py": {
+      "absolute": "/home/user/swarm/examples/airline/configs/tools.py",
+      "relative": "examples/airline/configs/tools.py",
+      "type": "text",
+      "size": 586,
+      "ext": ".py"
+    },
+    "examples/airline/configs/agents.py": {
+      "absolute": "/home/user/swarm/examples/airline/configs/agents.py",
+      "relative": "examples/airline/configs/agents.py",
+      "type": "text",
+      "size": 3305,
+      "ext": ".py"
+    },
+    "examples/airline/configs/__init__.py": {
+      "absolute": "/home/user/swarm/examples/airline/configs/__init__.py",
+      "relative": "examples/airline/configs/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "examples/airline/evals/function_evals.py": {
+      "absolute": "/home/user/swarm/examples/airline/evals/function_evals.py",
+      "relative": "examples/airline/evals/function_evals.py",
+      "type": "text",
+      "size": 859,
+      "ext": ".py"
+    },
+    "examples/airline/evals/eval_utils.py": {
+      "absolute": "/home/user/swarm/examples/airline/evals/eval_utils.py",
+      "relative": "examples/airline/evals/eval_utils.py",
+      "type": "text",
+      "size": 3633,
+      "ext": ".py"
+    },
+    "examples/airline/evals/eval_cases/triage_cases.json": {
+      "absolute": "/home/user/swarm/examples/airline/evals/eval_cases/triage_cases.json",
+      "relative": "examples/airline/evals/eval_cases/triage_cases.json",
+      "type": "text",
+      "size": 653,
+      "ext": ".json"
+    },
+    "examples/airline/evals/eval_cases/flight_modification_cases.json": {
+      "absolute": "/home/user/swarm/examples/airline/evals/eval_cases/flight_modification_cases.json",
+      "relative": "examples/airline/evals/eval_cases/flight_modification_cases.json",
+      "type": "text",
+      "size": 519,
+      "ext": ".json"
+    },
+    "examples/airline/evals/eval_results/flight_modification_evals.json": {
+      "absolute": "/home/user/swarm/examples/airline/evals/eval_results/flight_modification_evals.json",
+      "relative": "examples/airline/evals/eval_results/flight_modification_evals.json",
+      "type": "text",
+      "size": 13720,
+      "ext": ".json"
+    },
+    "examples/airline/evals/eval_results/triage_evals.json": {
+      "absolute": "/home/user/swarm/examples/airline/evals/eval_results/triage_evals.json",
+      "relative": "examples/airline/evals/eval_results/triage_evals.json",
+      "type": "text",
+      "size": 17946,
+      "ext": ".json"
+    },
+    "examples/airline/data/routines/prompts.py": {
+      "absolute": "/home/user/swarm/examples/airline/data/routines/prompts.py",
+      "relative": "examples/airline/data/routines/prompts.py",
+      "type": "text",
+      "size": 1775,
+      "ext": ".py"
+    },
+    "examples/airline/data/routines/baggage/policies.py": {
+      "absolute": "/home/user/swarm/examples/airline/data/routines/baggage/policies.py",
+      "relative": "examples/airline/data/routines/baggage/policies.py",
+      "type": "text",
+      "size": 1709,
+      "ext": ".py"
+    },
+    "examples/airline/data/routines/flight_modification/policies.py": {
+      "absolute": "/home/user/swarm/examples/airline/data/routines/flight_modification/policies.py",
+      "relative": "examples/airline/data/routines/flight_modification/policies.py",
+      "type": "text",
+      "size": 2802,
+      "ext": ".py"
+    },
+    "swarm/types.py": {
+      "absolute": "/home/user/swarm/swarm/types.py",
+      "relative": "swarm/types.py",
+      "type": "text",
+      "size": 1102,
+      "ext": ".py"
+    },
+    "swarm/util.py": {
+      "absolute": "/home/user/swarm/swarm/util.py",
+      "relative": "swarm/util.py",
+      "type": "text",
+      "size": 2469,
+      "ext": ".py"
+    },
+    "swarm/__init__.py": {
+      "absolute": "/home/user/swarm/swarm/__init__.py",
+      "relative": "swarm/__init__.py",
+      "type": "text",
+      "size": 101,
+      "ext": ".py"
+    },
+    "swarm/core.py": {
+      "absolute": "/home/user/swarm/swarm/core.py",
+      "relative": "swarm/core.py",
+      "type": "text",
+      "size": 10219,
+      "ext": ".py"
+    },
+    "swarm/repl/__init__.py": {
+      "absolute": "/home/user/swarm/swarm/repl/__init__.py",
+      "relative": "swarm/repl/__init__.py",
+      "type": "text",
+      "size": 32,
+      "ext": ".py"
+    },
+    "swarm/repl/repl.py": {
+      "absolute": "/home/user/swarm/swarm/repl/repl.py",
+      "relative": "swarm/repl/repl.py",
+      "type": "text",
+      "size": 2609,
+      "ext": ".py"
+    },
+    "assets/swarm_diagram.png": {
+      "absolute": "/home/user/swarm/assets/swarm_diagram.png",
+      "relative": "assets/swarm_diagram.png",
+      "type": "binary",
+      "size": 117795,
+      "ext": ".png"
+    },
+    "assets/diagram.png": {
+      "absolute": "/home/user/swarm/assets/diagram.png",
+      "relative": "assets/diagram.png",
+      "type": "binary",
+      "size": 142995,
+      "ext": ".png"
+    },
+    "assets/logo.png": {
+      "absolute": "/home/user/swarm/assets/logo.png",
+      "relative": "assets/logo.png",
+      "type": "binary",
+      "size": 160385,
+      "ext": ".png"
+    },
+    "tests/mock_client.py": {
+      "absolute": "/home/user/swarm/tests/mock_client.py",
+      "relative": "tests/mock_client.py",
+      "type": "text",
+      "size": 2912,
+      "ext": ".py"
+    },
+    "tests/test_util.py": {
+      "absolute": "/home/user/swarm/tests/test_util.py",
+      "relative": "tests/test_util.py",
+      "type": "text",
+      "size": 1519,
+      "ext": ".py"
+    },
+    "tests/__init__.py": {
+      "absolute": "/home/user/swarm/tests/__init__.py",
+      "relative": "tests/__init__.py",
+      "type": "text",
+      "size": 0,
+      "ext": ".py"
+    },
+    "tests/test_core.py": {
+      "absolute": "/home/user/swarm/tests/test_core.py",
+      "relative": "tests/test_core.py",
+      "type": "text",
+      "size": 4782,
+      "ext": ".py"
+    },
+    "tests/test_runs/test_20240402-113647.json": {
+      "absolute": "/home/user/swarm/tests/test_runs/test_20240402-113647.json",
+      "relative": "tests/test_runs/test_20240402-113647.json",
+      "type": "text",
+      "size": 260,
+      "ext": ".json"
+    },
+    "logs/session_20240425-140553.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-140553.json",
+      "relative": "logs/session_20240425-140553.json",
+      "type": "text",
+      "size": 309,
+      "ext": ".json"
+    },
+    "logs/session_20240425-141509.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-141509.json",
+      "relative": "logs/session_20240425-141509.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-212748.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-212748.json",
+      "relative": "logs/session_20240425-212748.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-211813.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-211813.json",
+      "relative": "logs/session_20240425-211813.json",
+      "type": "text",
+      "size": 296,
+      "ext": ".json"
+    },
+    "logs/session_20240425-140502.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-140502.json",
+      "relative": "logs/session_20240425-140502.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-145907.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-145907.json",
+      "relative": "logs/session_20240425-145907.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-145930.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-145930.json",
+      "relative": "logs/session_20240425-145930.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-213023.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-213023.json",
+      "relative": "logs/session_20240425-213023.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-172809.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-172809.json",
+      "relative": "logs/session_20240425-172809.json",
+      "type": "text",
+      "size": 314,
+      "ext": ".json"
+    },
+    "logs/session_20240402-112443.json": {
+      "absolute": "/home/user/swarm/logs/session_20240402-112443.json",
+      "relative": "logs/session_20240402-112443.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-141416.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-141416.json",
+      "relative": "logs/session_20240425-141416.json",
+      "type": "text",
+      "size": 306,
+      "ext": ".json"
+    },
+    "logs/session_20240425-211942.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-211942.json",
+      "relative": "logs/session_20240425-211942.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240402-113222.json": {
+      "absolute": "/home/user/swarm/logs/session_20240402-113222.json",
+      "relative": "logs/session_20240402-113222.json",
+      "type": "text",
+      "size": 264,
+      "ext": ".json"
+    },
+    "logs/session_20240402-112114.json": {
+      "absolute": "/home/user/swarm/logs/session_20240402-112114.json",
+      "relative": "logs/session_20240402-112114.json",
+      "type": "text",
+      "size": 288,
+      "ext": ".json"
+    },
+    "logs/session_20240425-135657.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-135657.json",
+      "relative": "logs/session_20240425-135657.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-140427.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-140427.json",
+      "relative": "logs/session_20240425-140427.json",
+      "type": "text",
+      "size": 296,
+      "ext": ".json"
+    },
+    "logs/session_20240425-212341.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-212341.json",
+      "relative": "logs/session_20240425-212341.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-140516.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-140516.json",
+      "relative": "logs/session_20240425-140516.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-155814.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-155814.json",
+      "relative": "logs/session_20240425-155814.json",
+      "type": "text",
+      "size": 314,
+      "ext": ".json"
+    },
+    "logs/session_20240425-135655.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-135655.json",
+      "relative": "logs/session_20240425-135655.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240402-113415.json": {
+      "absolute": "/home/user/swarm/logs/session_20240402-113415.json",
+      "relative": "logs/session_20240402-113415.json",
+      "type": "text",
+      "size": 462,
+      "ext": ".json"
+    },
+    "logs/session_20240425-141709.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-141709.json",
+      "relative": "logs/session_20240425-141709.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-150004.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-150004.json",
+      "relative": "logs/session_20240425-150004.json",
+      "type": "text",
+      "size": 279,
+      "ext": ".json"
+    },
+    "logs/session_20240425-145324.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-145324.json",
+      "relative": "logs/session_20240425-145324.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-145129.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-145129.json",
+      "relative": "logs/session_20240425-145129.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-211732.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-211732.json",
+      "relative": "logs/session_20240425-211732.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240402-112501.json": {
+      "absolute": "/home/user/swarm/logs/session_20240402-112501.json",
+      "relative": "logs/session_20240402-112501.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240402-112456.json": {
+      "absolute": "/home/user/swarm/logs/session_20240402-112456.json",
+      "relative": "logs/session_20240402-112456.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-212431.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-212431.json",
+      "relative": "logs/session_20240425-212431.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    },
+    "logs/session_20240425-150040.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-150040.json",
+      "relative": "logs/session_20240425-150040.json",
+      "type": "text",
+      "size": 286,
+      "ext": ".json"
+    },
+    "logs/session_20240425-135728.json": {
+      "absolute": "/home/user/swarm/logs/session_20240425-135728.json",
+      "relative": "logs/session_20240425-135728.json",
+      "type": "text",
+      "size": 222,
+      "ext": ".json"
+    }
+  },
+  "errors": []
+}
